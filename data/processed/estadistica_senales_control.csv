@@ -1,0 +1,43 @@
+﻿combinacion,variable,lotes,fuera_de_control,en_racha,pct_con_senal
+AGROALPHA · PROV-A,origen_ph,40,1,0,2.5
+AGROALPHA · PROV-A,origen_ia1,40,0,0,0.0
+AGROALPHA · PROV-A,retencion_ia_ea,40,0,0,0.0
+AGROALPHA · PROV-A,origen_densidad,40,1,0,2.5
+AGROALPHA · PROV-A,origen_susp_ia1,40,1,0,2.5
+AGROALPHA · PROV-B,origen_ph,40,0,0,0.0
+AGROALPHA · PROV-B,origen_ia1,40,2,0,5.0
+AGROALPHA · PROV-B,retencion_ia_ea,40,0,0,0.0
+AGROALPHA · PROV-B,origen_densidad,40,0,0,0.0
+AGROALPHA · PROV-B,origen_susp_ia1,40,0,0,0.0
+AGROALPHA · PROV-C,origen_ph,40,10,28,75.0
+AGROALPHA · PROV-C,origen_ia1,40,1,0,2.5
+AGROALPHA · PROV-C,retencion_ia_ea,40,14,23,57.5
+AGROALPHA · PROV-C,origen_densidad,40,0,0,0.0
+AGROALPHA · PROV-C,origen_susp_ia1,40,0,0,0.0
+CROCANT · PROV-A,origen_ph,45,1,0,2.2
+CROCANT · PROV-A,origen_ia1,45,1,0,2.2
+CROCANT · PROV-A,retencion_ia_ea,45,0,0,0.0
+CROCANT · PROV-A,origen_densidad,45,0,9,20.0
+CROCANT · PROV-A,origen_susp_ia1,45,0,0,0.0
+CROCANT · PROV-D,origen_ph,45,1,0,2.2
+CROCANT · PROV-D,origen_ia1,45,1,0,2.2
+CROCANT · PROV-D,retencion_ia_ea,45,0,0,0.0
+CROCANT · PROV-D,origen_densidad,45,0,9,20.0
+CROCANT · PROV-D,origen_susp_ia1,45,3,0,6.7
+DELETE · PROV-A,origen_ph,60,1,8,15.0
+DELETE · PROV-A,origen_ia1,60,3,8,18.3
+DELETE · PROV-A,retencion_ia_ea,60,0,0,0.0
+DELETE · PROV-A,origen_densidad,60,1,0,1.7
+DELETE · PROV-A,origen_susp_ia1,60,1,8,15.0
+GLIFORTE MAX · PROV-A,origen_ph,55,2,0,3.6
+GLIFORTE MAX · PROV-A,origen_ia1,55,3,0,5.5
+GLIFORTE MAX · PROV-A,retencion_ia_ea,55,0,0,0.0
+GLIFORTE MAX · PROV-A,origen_susp_ia1,55,2,9,20.0
+GLIFORTE MAX · PROV-E,origen_ph,55,0,0,0.0
+GLIFORTE MAX · PROV-E,origen_ia1,55,3,0,5.5
+GLIFORTE MAX · PROV-E,retencion_ia_ea,55,0,0,0.0
+GLIFORTE MAX · PROV-E,origen_susp_ia1,55,0,0,0.0
+MANCOPARTS · PROV-A,origen_ph,60,3,8,16.7
+MANCOPARTS · PROV-A,origen_ia1,60,3,0,5.0
+MANCOPARTS · PROV-A,retencion_ia_ea,60,1,0,1.7
+MANCOPARTS · PROV-A,origen_susp_ia1,60,3,9,18.3

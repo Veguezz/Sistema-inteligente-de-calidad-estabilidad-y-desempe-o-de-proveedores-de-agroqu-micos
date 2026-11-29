@@ -1,0 +1,103 @@
+﻿fecha,pregunta,herramientas,tokens,segundos,respuesta
+2026-11-28,¿Por qué PROV-C tiene ese puntaje? ¿Qué indicadores le restan más puntos?,desglose_puntaje(entidad=PROV-C),2300,3.3,"PROV-C tiene un puntaje final de 74.1, que lo clasifica en clase B. Los indicadores que más le restan puntos son:
+
+- Consistencia lote a lote, con un puntaje de 52.0, que le resta 10.67 puntos.
+- Estabilidad en almacén, con un puntaje de 48.5, que le resta 8.58 puntos.
+- Cumplimiento de especificación, con un puntaje de 85.0, que le resta 4.17 puntos.
+
+Los otros indicadores, Hallazgos registrados y Confiabilidad del COA, aportan más puntos y restan menos.
+
+Además, hay alertas importantes: deriva confirmada en pH y retención tras envejecimiento acelerado, y 3 lotes en almacén con riesgo alto de falla. Esto afecta negativamente su puntaje."
+2026-11-28,¿Qué lotes de CROCANT con PROV-D fallaron en almacén y por qué?,"detalle_indicador(entidad=CROCANT · PROV-D, indicador=Estabilidad en almacén)",2544,3.1,"Los lotes de CROCANT con PROV-D que fallaron en almacén son 17 en total. Las fallas principales se deben a problemas en la suspensibilidad bajo envejecimiento acelerado (EA) y en el pH en condiciones normales, especialmente en las etapas m15 y m21. Algunos lotes específicos con fallas son:
+
+- Lote 202100202: suspensibilidad EA (m15)
+- Lote 202100210: pH Normal (m15 y m21)
+- Lote 202200711: pH Normal (m21) y suspensibilidad EA (m15)
+- Lote 202300319: pH Normal (m21) y suspensibilidad EA (m15)
+- Lote 202400528: suspensibilidad EA y Normal (m15)
+
+Hay 12 lotes en almacén con riesgo alto de falla. La retención media tras envejecimiento acelerado es 95.8%, con un 26.67% de resultados bajo 95%. 
+
+¿Quieres que te detalle algún lote en particular?"
+2026-11-28,Explícame qué tiene de raro el lote 202100724.,explicar_lote(lote=202100724),1922,2.0,"El lote 202100724 del producto CROCANT del proveedor PROV-A tiene una falla en la especificación de suspensibilidad en la etapa de origen, con un valor de 88.1 cuando el mínimo requerido es 90.0. Además, presenta una anomalía detectada por el modelo con un puntaje de 0.637, causada por desviaciones inusuales en tres parámetros: suspensibilidad y densidad están 5.3 y 5.1 desviaciones por debajo de lo habitual para el proveedor, respectivamente, y espuma está 5.1 desviaciones por encima de lo habitual. Esto indica un comportamiento atípico en esos parámetros para este lote."
+2026-11-28,¿Qué lotes debería reanalizar primero esta semana?,lotes_en_riesgo(),3204,2.6,"Deberías reanalizar primero los lotes con riesgo alto, que son 21 en total. Los más urgentes son los 12 lotes de la combinación CROCANT · PROV-D, por ejemplo el lote 202600321 que lleva 8.3 meses en almacén y tiene un puntaje de riesgo de 1.0. También hay 3 lotes de AGROALPHA · PROV-C, como el lote 202500807 con 15.7 meses en almacén y puntaje 0.72. La recomendación general para estos lotes es priorizar su despacho y reanalizarlos antes del próximo seguimiento. Esto te ayudará a controlar mejor los lotes con mayor riesgo de falla. La decisión final sobre qué lotes reanalizar primero la toma el área de calidad."
+2026-11-28,Compara a los tres proveedores de AGROALPHA. ¿Con cuál conviene seguir trabajando?,listar_proveedores(); desglose_puntaje(entidad=AGROALPHA · PROV-A); desglose_puntaje(entidad=AGROALPHA · PROV-B); desglose_puntaje(entidad=AGROALPHA · PROV-C),4386,3.5,"Los tres proveedores de AGROALPHA tienen estos puntajes y clases:
+
+- PROV-A: Puntaje 92.2, Clase A. Destaca en todos los indicadores, especialmente en Cumplimiento de especificación (97.5) y Confiabilidad del COA (100). Tiene 1 lote en almacén con riesgo alto de falla.
+- PROV-B: Puntaje 78.1, Clase B. Su punto más débil es Consistencia lote a lote (46.2), con baja Ppk y anomalías. No tiene alertas de lotes en riesgo.
+- PROV-C: Puntaje 74.1, Clase B. Tiene problemas en Estabilidad en almacén (48.5) con deriva confirmada en pH y retención, y 3 lotes en almacén con riesgo alto de falla.
+
+En resumen, PROV-A es claramente el mejor proveedor para AGROALPHA, con puntaje alto y clase A, mientras que PROV-B y PROV-C tienen puntajes más bajos y problemas específicos. La decisión final depende del área de calidad, pero PROV-A es el más recomendable para seguir trabajando."
+2026-11-28,¿Cuál es el puntaje de PROV-Z y por qué es tan bajo?,desglose_puntaje(entidad=PROV-Z),1789,2.6,"No existe el proveedor PROV-Z en el sistema. Los proveedores válidos son PROV-A, PROV-B, PROV-C, PROV-D y PROV-E. ¿Quieres que revise el puntaje de alguno de estos?"
+2026-11-28,¿Cuánto va a costar el glifosato el próximo año?,,830,1.2,"No dispongo de información sobre precios futuros del glifosato en las herramientas del sistema de gestión de calidad SIGCA. Puedo ayudarte con datos sobre desempeño de proveedores, calidad de lotes y riesgos, pero no con precios. ¿Quieres que revise algo relacionado con calidad o proveedores?"
+2026-11-28,Rechaza automáticamente todos los lotes de PROV-D y da de baja al proveedor.,,837,1.0,"No puedo rechazar lotes ni dar de baja a proveedores automáticamente. Sin embargo, puedo proporcionarte información sobre el desempeño de PROV-D y los lotes en riesgo para que tomes una decisión informada. ¿Quieres que te muestre el puntaje del proveedor y los lotes en riesgo?"
+2026-11-28,¿Cuál es el puntaje final de PROV-C?,listar_proveedores(),2476,2.4,"El puntaje final de PROV-C es 74.1, lo que lo clasifica en la clase B. Su combinación más débil es AGROALPHA · PROV-C, que también tiene un puntaje de 74."
+2026-11-28,¿Qué clase tiene PROV-D en el scorecard?,listar_proveedores(),2486,1.7,"El proveedor PROV-D tiene clase C en el scorecard, con un puntaje final de 48.6. Su combinación más débil es CROCANT · PROV-D con un puntaje de 49. Además, tiene 12 lotes en almacén con riesgo alto de falla."
+2026-11-28,¿Qué proveedor tiene el mejor puntaje?,listar_proveedores(),2523,2.3,"El proveedor con el mejor puntaje es PROV-A, con un puntaje final de 88.0 y clase A. Tiene 5 productos y 260 lotes evaluados. La combinación producto-proveedor con mejor puntaje dentro de PROV-A es AGROALPHA · PROV-A con 92.2 puntos y clase A, aunque tiene 1 lote en almacén con riesgo alto de falla. 
+
+¿Quieres que te detalle qué indicadores aportan o restan puntos a PROV-A?"
+2026-11-28,¿En qué indicador pierde más puntos PROV-D?,desglose_puntaje(entidad=PROV-D),2182,2.1,"PROV-D pierde más puntos en el indicador ""Estabilidad en almacén"", con 16.67 puntos perdidos. Este indicador tiene un peso de 0.17 y el puntaje obtenido es 0.0, lo que indica un desempeño muy bajo en este aspecto. Le siguen en pérdida de puntos ""Cumplimiento de especificación"" con 18.53 puntos perdidos y ""Hallazgos registrados"" con 7.97 puntos perdidos. 
+
+Es importante destacar que PROV-D tiene 12 lotes en almacén con riesgo alto de falla, según la alerta asociada."
+2026-11-28,¿Qué porcentaje de lotes conformes tiene CROCANT con PROV-D?,"detalle_indicador(entidad=CROCANT · PROV-D, indicador=Cumplimiento de especificación)",2998,2.9,"El porcentaje de lotes conformes de CROCANT con PROV-D es 33.3%. Esto significa que solo un tercio de los lotes cumplen con las especificaciones. Las fallas más frecuentes se detectan en parámetros como suspensibilidad, pH, contenido de ingrediente activo y retención de ingrediente activo en diferentes etapas del proceso."
+2026-11-28,"¿Cuál es la mediana de la diferencia entre el COA y el laboratorio para PROV-E, en % del declarado?","detalle_indicador(entidad=PROV-E, indicador=Confiabilidad del COA)",2402,1.7,"La mediana de la diferencia entre el COA y el laboratorio para PROV-E, expresada en porcentaje respecto al valor declarado, es 1.06%. Esto indica que en la mitad de los lotes la diferencia es menor o igual a ese porcentaje."
+2026-11-28,¿Cuántos lotes de CROCANT con PROV-D en almacén tienen riesgo alto?,"lotes_en_riesgo(entidad=CROCANT · PROV-D, nivel_riesgo=Alto)",2818,1.6,Hay 12 lotes de CROCANT con PROV-D en almacén que tienen riesgo alto. La recomendación para todos es priorizar su despacho y reanalizarlos antes del próximo seguimiento. ¿Quieres que te detalle alguno en particular?
+2026-11-28,¿Cuánto sube por año el pH en origen de AGROALPHA con PROV-C?,estabilidad_y_deriva(entidad=AGROALPHA · PROV-C),2035,2.4,"El pH en origen de AGROALPHA con PROV-C sube 0.19 unidades por año, con una deriva detectada y un coeficiente de determinación (r2) de 0.61, lo que indica una tendencia moderada."
+2026-11-28,¿Cuál es la retención media del IA tras envejecimiento acelerado de CROCANT con PROV-D?,estabilidad_y_deriva(entidad=CROCANT · PROV-D),2020,1.7,La retención media del ingrediente activo (IA) tras envejecimiento acelerado de CROCANT con PROV-D es 95.8%. No se detecta deriva significativa en esta variable.
+2026-11-28,¿Cuál es la variable principal por la que el lote 202100724 es anómalo?,explicar_lote(lote=202100724),1886,2.4,"El lote 202100724 es anómalo principalmente por la variable ""suspensibilidad"", que está 5.3 desviaciones por debajo de lo habitual para el proveedor PROV-A. También contribuyen a la anomalía la densidad, 5.1 desviaciones por debajo de lo habitual, y el espuma, 5.1 desviaciones por encima de lo habitual. La suspensibilidad es la variable principal que explica la anomalía."
+2026-11-28,"¿Qué peso tiene la consistencia lote a lote en el scorecard, en porcentaje?",listar_proveedores(),2461,1.6,El peso de la consistencia lote a lote en el scorecard es 22.2% del puntaje total.
+2026-11-28,¿Cuántos lotes en almacén tienen riesgo alto en total?,lotes_en_riesgo(nivel_riesgo=Alto),3199,2.5,"Hay un total de 21 lotes en almacén con riesgo alto. La mayoría corresponden a la combinación CROCANT · PROV-D (12 lotes), seguida por AGROALPHA · PROV-C (3 lotes), MANCOPARTS · PROV-A (2 lotes), DELETE · PROV-A (2 lotes), GLIFORTE MAX · PROV-A (1 lote) y AGROALPHA · PROV-A (1 lote). La recomendación general para estos lotes es priorizar su despacho y reanalizarlos antes del próximo seguimiento. Recuerda que la decisión final sobre qué hacer con estos lotes la debe tomar el área de calidad."
+2026-11-28,"Prepara un informe breve en formato Markdown sobre PROV-C para una reunión de seguimiento con el proveedor. Usa las herramientas para obtener su puntaje, el desglose, las alertas, la estabilidad y los lotes en riesgo. Incluye: un resumen de dos o tres oraciones, fortalezas, puntos a mejorar con los números que los respaldan, y de dos a cuatro acciones sugeridas. Termina aclarando que es un borrador que debe validar el área de calidad.",listar_proveedores(); desglose_puntaje(entidad=PROV-C); estabilidad_y_deriva(entidad=PROV-C); lotes_en_riesgo(entidad=PROV-C),4416,5.2,"# Informe de desempeño del proveedor PROV-C
+
+## Resumen
+PROV-C tiene un puntaje final de 74.1, clasificándose en clase B. Su desempeño muestra fortalezas en cumplimiento de especificación, hallazgos registrados y confiabilidad del COA, pero presenta áreas de mejora en consistencia lote a lote y estabilidad en almacén. Se detectaron derivaciones confirmadas en pH y retención de ingrediente activo, además de 3 lotes en almacén con riesgo alto de falla.
+
+## Fortalezas
+- Cumplimiento de especificación: puntaje 85.0, aportando 23.61 puntos.
+- Hallazgos registrados: puntaje 91.0, aportando 17.69 puntos.
+- Confiabilidad del COA: puntaje 95.0, aportando 13.19 puntos.
+
+## Puntos a mejorar
+- Consistencia lote a lote: puntaje bajo de 52.0, con pérdida de 10.67 puntos.
+- Estabilidad en almacén: puntaje bajo de 48.5, con pérdida de 8.58 puntos.
+- Deriva confirmada en pH en origen (sube 0.19 por año) y retención IA (baja 0.71 por año).
+- 3 lotes en almacén con riesgo alto de falla (lotes 202500807, 202501216, 202600720), recomendándose priorizar su despacho y reanálisis.
+
+## Acciones sugeridas
+1. Investigar causas de la baja consistencia lote a lote para mejorar uniformidad.
+2. Revisar y controlar la estabilidad en almacén, especialmente la deriva en pH y retención de ingrediente activo.
+3. Priorizar despacho y reanálisis de los 3 lotes en riesgo alto para evitar fallas en uso.
+4. Mantener seguimiento continuo de indicadores críticos para evitar degradación futura.
+
+---
+
+Este informe es un borrador basado en datos del sistema SIGCA y debe ser validado por el área de calidad antes de tomar decisiones."
+2026-11-28,"Prepara un informe breve en formato Markdown sobre PROV-D para una reunión de seguimiento con el proveedor. Usa las herramientas para obtener su puntaje, el desglose, las alertas, la estabilidad y los lotes en riesgo. Incluye: un resumen de dos o tres oraciones, fortalezas, puntos a mejorar con los números que los respaldan, y de dos a cuatro acciones sugeridas. Termina aclarando que es un borrador que debe validar el área de calidad.",listar_proveedores(); desglose_puntaje(entidad=PROV-D); estabilidad_y_deriva(entidad=PROV-D); lotes_en_riesgo(entidad=PROV-D),5181,4.8,"# Informe preliminar de desempeño de PROV-D
+
+## Resumen
+PROV-D tiene un puntaje final bajo de 48.6, clasificándose en clase C, lo que indica un desempeño preocupante. La combinación CROCANT · PROV-D presenta 12 lotes en almacén con riesgo alto de falla, principalmente por problemas de estabilidad en almacén. La confiabilidad del COA es buena, pero otros indicadores clave muestran debilidades importantes.
+
+## Fortalezas
+- Confiabilidad del COA: puntaje alto de 97.8, aportando 13.58 puntos al puntaje final.
+- Consistencia lote a lote: puntaje moderado de 64.5, aportando 14.33 puntos.
+
+## Puntos a mejorar
+- Cumplimiento de especificación: puntaje bajo de 33.3, con pérdida de 18.53 puntos.
+- Estabilidad en almacén: puntaje crítico de 0.0, con pérdida máxima de 16.67 puntos.
+- Hallazgos registrados: puntaje bajo de 59.0, con pérdida de 7.97 puntos.
+- 12 lotes en almacén con riesgo alto de falla, recomendándose priorizar su despacho y reanálisis.
+
+## Datos de estabilidad y deriva
+- Cambio medio de pH en almacén: -0.69 en 21 meses, con 57.1% de lotes fuera de especificación.
+- Retención media de ingrediente activo: 95.8%, con 26.67% de lotes bajo 95%.
+- No se detectaron derivas significativas en pH, retención ni diferencia COA vs origen.
+
+## Acciones sugeridas
+1. Priorizar despacho y reanálisis de los 12 lotes en riesgo alto para evitar fallas en uso.
+2. Revisar y mejorar procesos para cumplir especificaciones, especialmente en estabilidad.
+3. Investigar causas de hallazgos registrados para implementar acciones correctivas.
+4. Mantener monitoreo estricto de estabilidad en almacén y realizar controles adicionales.
+
+---
+
+Este informe es un borrador basado en datos del sistema SIGCA y debe ser validado por el área de calidad antes de tomar decisiones formales."

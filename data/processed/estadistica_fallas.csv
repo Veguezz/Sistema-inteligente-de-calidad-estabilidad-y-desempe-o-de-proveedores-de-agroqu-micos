@@ -1,0 +1,136 @@
+﻿lote,producto,proveedor,etapa,columna,parametro,condicion,valor,minimo,maximo
+202300422,AGROALPHA,PROV-C,origen,origen_ia1,contenido_ia,Normal,97.1,100.0,110.0
+202301220,AGROALPHA,PROV-C,origen,origen_ia1,contenido_ia,Normal,96.2,100.0,110.0
+202401204,AGROALPHA,PROV-B,origen,origen_ia1,contenido_ia,Normal,96.9,100.0,110.0
+202600113,AGROALPHA,PROV-B,origen,origen_ia1,contenido_ia,Normal,96.5,100.0,110.0
+202101027,CROCANT,PROV-D,origen,origen_ia1,contenido_ia,Normal,194.3,200.0,212.0
+202200809,CROCANT,PROV-A,origen,origen_ia1,contenido_ia,Normal,193.5,200.0,212.0
+202400729,DELETE,PROV-A,origen,origen_ia1,contenido_ia,Normal,234.9,240.0,254.4
+202401201,DELETE,PROV-A,origen,origen_ia1,contenido_ia,Normal,234.0,240.0,254.4
+202500718,DELETE,PROV-A,origen,origen_ia1,contenido_ia,Normal,234.0,240.0,254.4
+202100325,GLIFORTE MAX,PROV-E,origen,origen_ia1,contenido_ia,Normal,881.4,888.0,913.0
+202100511,GLIFORTE MAX,PROV-E,origen,origen_ia1,contenido_ia,Normal,884.2,888.0,913.0
+202100706,GLIFORTE MAX,PROV-E,origen,origen_ia1,contenido_ia,Normal,885.3,888.0,913.0
+202101101,GLIFORTE MAX,PROV-E,origen,origen_ia1,contenido_ia,Normal,884.9,888.0,913.0
+202200816,GLIFORTE MAX,PROV-E,origen,origen_ia1,contenido_ia,Normal,887.2,888.0,913.0
+202201014,GLIFORTE MAX,PROV-E,origen,origen_ia1,contenido_ia,Normal,883.3,888.0,913.0
+202201022,GLIFORTE MAX,PROV-E,origen,origen_ia1,contenido_ia,Normal,886.1,888.0,913.0
+202300527,GLIFORTE MAX,PROV-E,origen,origen_ia1,contenido_ia,Normal,880.6,888.0,913.0
+202300603,GLIFORTE MAX,PROV-E,origen,origen_ia1,contenido_ia,Normal,887.5,888.0,913.0
+202301117,GLIFORTE MAX,PROV-E,origen,origen_ia1,contenido_ia,Normal,885.1,888.0,913.0
+202400331,GLIFORTE MAX,PROV-E,origen,origen_ia1,contenido_ia,Normal,869.9,888.0,913.0
+202400505,GLIFORTE MAX,PROV-E,origen,origen_ia1,contenido_ia,Normal,882.1,888.0,913.0
+202400611,GLIFORTE MAX,PROV-E,origen,origen_ia1,contenido_ia,Normal,878.5,888.0,913.0
+202400802,GLIFORTE MAX,PROV-E,origen,origen_ia1,contenido_ia,Normal,881.0,888.0,913.0
+202401128,GLIFORTE MAX,PROV-E,origen,origen_ia1,contenido_ia,Normal,886.3,888.0,913.0
+202401221,GLIFORTE MAX,PROV-A,origen,origen_ia1,contenido_ia,Normal,868.0,888.0,913.0
+202500121,GLIFORTE MAX,PROV-E,origen,origen_ia1,contenido_ia,Normal,852.7,888.0,913.0
+202500219,GLIFORTE MAX,PROV-E,origen,origen_ia1,contenido_ia,Normal,883.1,888.0,913.0
+202500615,GLIFORTE MAX,PROV-E,origen,origen_ia1,contenido_ia,Normal,886.5,888.0,913.0
+202500810,GLIFORTE MAX,PROV-E,origen,origen_ia1,contenido_ia,Normal,886.2,888.0,913.0
+202301115,MANCOPARTS,PROV-A,origen,origen_ia1,contenido_ia,Normal,772.8,800.0,825.0
+202600322,MANCOPARTS,PROV-A,origen,origen_ia1,contenido_ia,Normal,769.1,800.0,825.0
+202100612,CROCANT,PROV-A,origen,origen_ph,ph,Normal,5.09,5.2,6.6
+202400401,MANCOPARTS,PROV-A,origen,origen_ph,ph,Normal,9.34,6.0,9.0
+202100612,CROCANT,PROV-A,origen,origen_ph_ea,ph,EA,5.0,5.2,6.6
+202300527,GLIFORTE MAX,PROV-E,origen,origen_ph_ea,ph,EA,4.47,4.5,5.2
+202400401,MANCOPARTS,PROV-A,origen,origen_ph_ea,ph,EA,9.28,6.0,9.0
+202300415,DELETE,PROV-A,origen,origen_espuma,espuma,Normal,13.7,0.0,10.0
+202300825,DELETE,PROV-A,origen,origen_espuma,espuma,Normal,15.5,0.0,10.0
+202600301,MANCOPARTS,PROV-A,origen,origen_espuma,espuma,Normal,25.9,0.0,20.0
+202200821,AGROALPHA,PROV-B,origen,origen_espuma_ea,espuma,EA,3.4,0.0,3.0
+202201227,CROCANT,PROV-D,origen,origen_espuma_ea,espuma,EA,10.3,0.0,10.0
+202200712,DELETE,PROV-A,origen,origen_espuma_ea,espuma,EA,10.3,0.0,10.0
+202300415,DELETE,PROV-A,origen,origen_espuma_ea,espuma,EA,14.9,0.0,10.0
+202300825,DELETE,PROV-A,origen,origen_espuma_ea,espuma,EA,16.2,0.0,10.0
+202400426,GLIFORTE MAX,PROV-A,origen,origen_espuma_ea,espuma,EA,22.0,0.0,20.0
+202501229,GLIFORTE MAX,PROV-A,origen,origen_espuma_ea,espuma,EA,21.7,0.0,20.0
+202600301,MANCOPARTS,PROV-A,origen,origen_espuma_ea,espuma,EA,28.6,0.0,20.0
+202600704,MANCOPARTS,PROV-A,origen,origen_espuma_ea,espuma,EA,20.3,0.0,20.0
+202100321,AGROALPHA,PROV-A,origen,origen_susp_ia1,suspensibilidad,Normal,86.2,90.0,100.0
+202300314,AGROALPHA,PROV-C,origen,origen_susp_ia1,suspensibilidad,Normal,87.3,90.0,100.0
+202301025,CROCANT,PROV-D,origen,origen_susp_ia1,suspensibilidad,Normal,84.4,90.0,100.0
+202101217,DELETE,PROV-A,origen,origen_susp_ia1,suspensibilidad,Normal,87.8,90.0,100.0
+202100321,AGROALPHA,PROV-A,origen,origen_susp_ia1_ea,suspensibilidad,EA,86.3,90.0,100.0
+202200821,AGROALPHA,PROV-B,origen,origen_susp_ia1_ea,suspensibilidad,EA,89.5,90.0,100.0
+202300314,AGROALPHA,PROV-C,origen,origen_susp_ia1_ea,suspensibilidad,EA,85.3,90.0,100.0
+202300506,AGROALPHA,PROV-C,origen,origen_susp_ia1_ea,suspensibilidad,EA,89.4,90.0,100.0
+202400204,AGROALPHA,PROV-B,origen,origen_susp_ia1_ea,suspensibilidad,EA,88.9,90.0,100.0
+202600224,AGROALPHA,PROV-B,origen,origen_susp_ia1_ea,suspensibilidad,EA,87.8,90.0,100.0
+202100202,CROCANT,PROV-D,origen,origen_susp_ia1_ea,suspensibilidad,EA,89.9,90.0,100.0
+202100724,CROCANT,PROV-A,origen,origen_susp_ia1_ea,suspensibilidad,EA,88.1,90.0,100.0
+202201009,CROCANT,PROV-D,origen,origen_susp_ia1_ea,suspensibilidad,EA,87.9,90.0,100.0
+202201227,CROCANT,PROV-D,origen,origen_susp_ia1_ea,suspensibilidad,EA,87.9,90.0,100.0
+202301025,CROCANT,PROV-D,origen,origen_susp_ia1_ea,suspensibilidad,EA,83.0,90.0,100.0
+202400528,CROCANT,PROV-D,origen,origen_susp_ia1_ea,suspensibilidad,EA,87.4,90.0,100.0
+202600306,CROCANT,PROV-D,origen,origen_susp_ia1_ea,suspensibilidad,EA,87.8,90.0,100.0
+202600321,CROCANT,PROV-D,origen,origen_susp_ia1_ea,suspensibilidad,EA,88.7,90.0,100.0
+202101217,DELETE,PROV-A,origen,origen_susp_ia1_ea,suspensibilidad,EA,84.5,90.0,100.0
+202200712,DELETE,PROV-A,origen,origen_susp_ia1_ea,suspensibilidad,EA,89.8,90.0,100.0
+202501229,GLIFORTE MAX,PROV-A,origen,origen_susp_ia1_ea,suspensibilidad,EA,88.4,90.0,100.0
+202400723,MANCOPARTS,PROV-A,origen,origen_susp_ia1_ea,suspensibilidad,EA,58.9,60.0,100.0
+202600519,GLIFORTE MAX,PROV-A,checklist,checklist_ph,ph,Normal,4.23,4.5,5.2
+202600816,GLIFORTE MAX,PROV-E,checklist,checklist_ph,ph,Normal,5.62,4.5,5.2
+202500816,AGROALPHA,PROV-B,checklist,checklist_espuma_ea,espuma,EA,3.1,0.0,3.0
+202300505,AGROALPHA,PROV-B,checklist,checklist_susp,suspensibilidad,Normal,89.9,90.0,100.0
+202400204,AGROALPHA,PROV-B,checklist,checklist_susp,suspensibilidad,Normal,88.6,90.0,100.0
+202501115,MANCOPARTS,PROV-A,checklist,checklist_susp,suspensibilidad,Normal,56.1,60.0,100.0
+202100311,AGROALPHA,PROV-C,checklist,checklist_susp_ea,suspensibilidad,EA,89.5,90.0,100.0
+202300505,AGROALPHA,PROV-B,checklist,checklist_susp_ea,suspensibilidad,EA,87.5,90.0,100.0
+202400204,AGROALPHA,PROV-B,checklist,checklist_susp_ea,suspensibilidad,EA,88.6,90.0,100.0
+202600224,AGROALPHA,PROV-B,checklist,checklist_susp_ea,suspensibilidad,EA,89.0,90.0,100.0
+202200506,CROCANT,PROV-D,checklist,checklist_susp_ea,suspensibilidad,EA,88.6,90.0,100.0
+202200616,CROCANT,PROV-D,checklist,checklist_susp_ea,suspensibilidad,EA,88.8,90.0,100.0
+202200711,CROCANT,PROV-D,checklist,checklist_susp_ea,suspensibilidad,EA,88.8,90.0,100.0
+202201126,CROCANT,PROV-D,checklist,checklist_susp_ea,suspensibilidad,EA,88.5,90.0,100.0
+202300319,CROCANT,PROV-D,checklist,checklist_susp_ea,suspensibilidad,EA,88.0,90.0,100.0
+202400925,CROCANT,PROV-D,checklist,checklist_susp_ea,suspensibilidad,EA,87.6,90.0,100.0
+202501021,CROCANT,PROV-D,checklist,checklist_susp_ea,suspensibilidad,EA,85.9,90.0,100.0
+202600612,CROCANT,PROV-D,checklist,checklist_susp_ea,suspensibilidad,EA,87.8,90.0,100.0
+202501115,MANCOPARTS,PROV-A,checklist,checklist_susp_ea,suspensibilidad,EA,54.2,60.0,100.0
+202500910,CROCANT,PROV-A,m9,m9_ph,ph,Normal,7.05,5.2,6.6
+202100210,CROCANT,PROV-D,m15,m15_ph,ph,Normal,5.11,5.2,6.6
+202300430,MANCOPARTS,PROV-A,m15,m15_ph,ph,Normal,9.47,6.0,9.0
+202400204,AGROALPHA,PROV-B,m15,m15_susp,suspensibilidad,Normal,89.4,90.0,100.0
+202400528,CROCANT,PROV-D,m15,m15_susp,suspensibilidad,Normal,89.9,90.0,100.0
+202300505,AGROALPHA,PROV-B,m15,m15_susp_ea,suspensibilidad,EA,87.9,90.0,100.0
+202400204,AGROALPHA,PROV-B,m15,m15_susp_ea,suspensibilidad,EA,88.0,90.0,100.0
+202100202,CROCANT,PROV-D,m15,m15_susp_ea,suspensibilidad,EA,88.2,90.0,100.0
+202100915,CROCANT,PROV-D,m15,m15_susp_ea,suspensibilidad,EA,88.3,90.0,100.0
+202200711,CROCANT,PROV-D,m15,m15_susp_ea,suspensibilidad,EA,87.2,90.0,100.0
+202201126,CROCANT,PROV-D,m15,m15_susp_ea,suspensibilidad,EA,89.7,90.0,100.0
+202300106,CROCANT,PROV-D,m15,m15_susp_ea,suspensibilidad,EA,89.9,90.0,100.0
+202300125,CROCANT,PROV-D,m15,m15_susp_ea,suspensibilidad,EA,88.0,90.0,100.0
+202300215,CROCANT,PROV-D,m15,m15_susp_ea,suspensibilidad,EA,88.3,90.0,100.0
+202300319,CROCANT,PROV-D,m15,m15_susp_ea,suspensibilidad,EA,88.5,90.0,100.0
+202300720,CROCANT,PROV-D,m15,m15_susp_ea,suspensibilidad,EA,89.5,90.0,100.0
+202301025,CROCANT,PROV-D,m15,m15_susp_ea,suspensibilidad,EA,89.6,90.0,100.0
+202400528,CROCANT,PROV-D,m15,m15_susp_ea,suspensibilidad,EA,87.0,90.0,100.0
+202100808,GLIFORTE MAX,PROV-E,m15,m15_susp_ea,suspensibilidad,EA,89.7,90.0,100.0
+202400818,GLIFORTE MAX,PROV-A,m15,m15_susp_ea,suspensibilidad,EA,89.7,90.0,100.0
+202500219,GLIFORTE MAX,PROV-E,m15,m15_susp_ea,suspensibilidad,EA,89.3,90.0,100.0
+202100210,CROCANT,PROV-D,m21,m21_ph,ph,Normal,4.83,5.2,6.6
+202200412,CROCANT,PROV-D,m21,m21_ph,ph,Normal,5.16,5.2,6.6
+202200506,CROCANT,PROV-D,m21,m21_ph,ph,Normal,4.98,5.2,6.6
+202200711,CROCANT,PROV-D,m21,m21_ph,ph,Normal,4.95,5.2,6.6
+202201125,CROCANT,PROV-D,m21,m21_ph,ph,Normal,5.13,5.2,6.6
+202201126,CROCANT,PROV-D,m21,m21_ph,ph,Normal,5.19,5.2,6.6
+202300106,CROCANT,PROV-D,m21,m21_ph,ph,Normal,5.12,5.2,6.6
+202300125,CROCANT,PROV-D,m21,m21_ph,ph,Normal,5.13,5.2,6.6
+202300319,CROCANT,PROV-D,m21,m21_ph,ph,Normal,4.91,5.2,6.6
+202300720,CROCANT,PROV-D,m21,m21_ph,ph,Normal,5.04,5.2,6.6
+202400831,CROCANT,PROV-D,m21,m21_ph,ph,Normal,5.1,5.2,6.6
+202401220,CROCANT,PROV-D,m21,m21_ph,ph,Normal,5.13,5.2,6.6
+202100202,CROCANT,PROV-D,origen,retencion_ia_ea,retencion_ia_ea,EA,93.67,95.0,
+202100915,CROCANT,PROV-D,origen,retencion_ia_ea,retencion_ia_ea,EA,94.37,95.0,
+202200323,CROCANT,PROV-D,origen,retencion_ia_ea,retencion_ia_ea,EA,94.95,95.0,
+202200711,CROCANT,PROV-D,origen,retencion_ia_ea,retencion_ia_ea,EA,94.74,95.0,
+202201126,CROCANT,PROV-D,origen,retencion_ia_ea,retencion_ia_ea,EA,93.94,95.0,
+202301025,CROCANT,PROV-D,origen,retencion_ia_ea,retencion_ia_ea,EA,93.87,95.0,
+202401208,CROCANT,PROV-D,origen,retencion_ia_ea,retencion_ia_ea,EA,93.74,95.0,
+202500920,CROCANT,PROV-D,origen,retencion_ia_ea,retencion_ia_ea,EA,94.89,95.0,
+202501021,CROCANT,PROV-D,origen,retencion_ia_ea,retencion_ia_ea,EA,94.27,95.0,
+202501231,CROCANT,PROV-D,origen,retencion_ia_ea,retencion_ia_ea,EA,94.67,95.0,
+202600321,CROCANT,PROV-D,origen,retencion_ia_ea,retencion_ia_ea,EA,93.45,95.0,
+202600612,CROCANT,PROV-D,origen,retencion_ia_ea,retencion_ia_ea,EA,94.32,95.0,
+202600829,AGROALPHA,PROV-C,origen,retencion_ia_ea,retencion_ia_ea,EA,94.79,95.0,

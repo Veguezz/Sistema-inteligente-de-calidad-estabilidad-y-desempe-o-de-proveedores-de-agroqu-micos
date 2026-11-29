@@ -1,0 +1,71 @@
+﻿nivel,entidad,indicador,puntaje_indicador,peso,puntos_aportados,puntos_perdidos,detalle
+combinacion,AGROALPHA · PROV-A,Cumplimiento de especificación,97.5,0.2778,27.08,0.69,% de lotes conformes: 97.5
+combinacion,AGROALPHA · PROV-A,Consistencia lote a lote,81.9,0.2222,18.21,4.02,Ppk promedio en origen (puntaje): 84.24 | % de lotes anómalos (Isolation Forest): 2.5
+combinacion,AGROALPHA · PROV-A,Hallazgos registrados,90.0,0.1944,17.5,1.94,Puntaje medio de observaciones (sobre 10): 9.8
+combinacion,AGROALPHA · PROV-A,Estabilidad en almacén,93.3,0.1667,15.56,1.11,% de lotes con falla en almacén: 0.0 | Ppk de la retención tras EA: 4.13 | % de lotes en almacén con riesgo alto: 10.0
+combinacion,AGROALPHA · PROV-A,Confiabilidad del COA,100.0,0.1389,13.89,0.0,Mediana |COA − origen| (% del declarado): 0.3 | % de lotes con IA bajo el declarado en origen: 0.0
+combinacion,AGROALPHA · PROV-B,Cumplimiento de especificación,82.5,0.2778,22.92,4.86,% de lotes conformes: 82.5
+combinacion,AGROALPHA · PROV-B,Consistencia lote a lote,46.2,0.2222,10.28,11.94,Ppk promedio en origen (puntaje): 36.67 | % de lotes anómalos (Isolation Forest): 2.5
+combinacion,AGROALPHA · PROV-B,Hallazgos registrados,83.5,0.1944,16.24,3.21,Puntaje medio de observaciones (sobre 10): 9.67
+combinacion,AGROALPHA · PROV-B,Estabilidad en almacén,93.1,0.1667,15.51,1.16,% de lotes con falla en almacén: 6.25 | Ppk de la retención tras EA: 2.08 | % de lotes en almacén con riesgo alto: 0.0
+combinacion,AGROALPHA · PROV-B,Confiabilidad del COA,95.0,0.1389,13.19,0.69,Mediana |COA − origen| (% del declarado): 0.35 | % de lotes con IA bajo el declarado en origen: 5.0
+combinacion,AGROALPHA · PROV-C,Cumplimiento de especificación,85.0,0.2778,23.61,4.17,% de lotes conformes: 85.0
+combinacion,AGROALPHA · PROV-C,Consistencia lote a lote,52.0,0.2222,11.57,10.66,Ppk promedio en origen (puntaje): 52.73 | % de lotes anómalos (Isolation Forest): 5.0
+combinacion,AGROALPHA · PROV-C,Hallazgos registrados,91.0,0.1944,17.69,1.75,Puntaje medio de observaciones (sobre 10): 9.82
+combinacion,AGROALPHA · PROV-C,Estabilidad en almacén,48.5,0.1667,8.08,8.59,% de lotes con falla en almacén: 0.0 | Ppk de la retención tras EA: 0.67 | % de lotes en almacén con riesgo alto: 27.27
+combinacion,AGROALPHA · PROV-C,Confiabilidad del COA,95.0,0.1389,13.19,0.69,Mediana |COA − origen| (% del declarado): 0.3 | % de lotes con IA bajo el declarado en origen: 5.0
+combinacion,CROCANT · PROV-A,Cumplimiento de especificación,91.1,0.2778,25.31,2.47,% de lotes conformes: 91.11
+combinacion,CROCANT · PROV-A,Consistencia lote a lote,79.6,0.2222,17.68,4.54,Ppk promedio en origen (puntaje): 87.58 | % de lotes anómalos (Isolation Forest): 4.44
+combinacion,CROCANT · PROV-A,Hallazgos registrados,93.0,0.1944,18.08,1.36,Puntaje medio de observaciones (sobre 10): 9.86
+combinacion,CROCANT · PROV-A,Estabilidad en almacén,96.9,0.1667,16.15,0.51,% de lotes con falla en almacén: 2.78 | Ppk de la retención tras EA: 3.51 | % de lotes en almacén con riesgo alto: 0.0
+combinacion,CROCANT · PROV-A,Confiabilidad del COA,97.8,0.1389,13.58,0.31,Mediana |COA − origen| (% del declarado): 0.3 | % de lotes con IA bajo el declarado en origen: 2.22
+combinacion,CROCANT · PROV-D,Cumplimiento de especificación,33.3,0.2778,9.26,18.52,% de lotes conformes: 33.33
+combinacion,CROCANT · PROV-D,Consistencia lote a lote,64.5,0.2222,14.33,7.9,Ppk promedio en origen (puntaje): 74.85 | % de lotes anómalos (Isolation Forest): 6.67
+combinacion,CROCANT · PROV-D,Hallazgos registrados,59.0,0.1944,11.47,7.97,Puntaje medio de observaciones (sobre 10): 9.18
+combinacion,CROCANT · PROV-D,Estabilidad en almacén,0.0,0.1667,0.0,16.67,% de lotes con falla en almacén: 42.5 | Ppk de la retención tras EA: 0.2 | % de lotes en almacén con riesgo alto: 100.0
+combinacion,CROCANT · PROV-D,Confiabilidad del COA,97.8,0.1389,13.58,0.31,Mediana |COA − origen| (% del declarado): 0.2 | % de lotes con IA bajo el declarado en origen: 2.22
+combinacion,DELETE · PROV-A,Cumplimiento de especificación,88.3,0.2778,24.54,3.24,% de lotes conformes: 88.33
+combinacion,DELETE · PROV-A,Consistencia lote a lote,80.2,0.2222,17.81,4.41,Ppk promedio en origen (puntaje): 79.09 | % de lotes anómalos (Isolation Forest): 1.67
+combinacion,DELETE · PROV-A,Hallazgos registrados,87.5,0.1944,17.01,2.43,Puntaje medio de observaciones (sobre 10): 9.75
+combinacion,DELETE · PROV-A,Estabilidad en almacén,90.5,0.1667,15.08,1.59,% de lotes con falla en almacén: 0.0 | Ppk de la retención tras EA: 3.32 | % de lotes en almacén con riesgo alto: 14.29
+combinacion,DELETE · PROV-A,Confiabilidad del COA,95.0,0.1389,13.19,0.69,Mediana |COA − origen| (% del declarado): 0.25 | % de lotes con IA bajo el declarado en origen: 5.0
+combinacion,GLIFORTE MAX · PROV-A,Cumplimiento de especificación,90.9,0.2778,25.25,2.53,% de lotes conformes: 90.91
+combinacion,GLIFORTE MAX · PROV-A,Consistencia lote a lote,80.1,0.2222,17.8,4.42,Ppk promedio en origen (puntaje): 79.54 | % de lotes anómalos (Isolation Forest): 1.82
+combinacion,GLIFORTE MAX · PROV-A,Hallazgos registrados,91.0,0.1944,17.69,1.75,Puntaje medio de observaciones (sobre 10): 9.82
+combinacion,GLIFORTE MAX · PROV-A,Estabilidad en almacén,93.5,0.1667,15.59,1.08,% de lotes con falla en almacén: 2.08 | Ppk de la retención tras EA: 3.15 | % de lotes en almacén con riesgo alto: 6.25
+combinacion,GLIFORTE MAX · PROV-A,Confiabilidad del COA,98.2,0.1389,13.64,0.25,Mediana |COA − origen| (% del declarado): 0.26 | % de lotes con IA bajo el declarado en origen: 1.82
+combinacion,GLIFORTE MAX · PROV-E,Cumplimiento de especificación,61.8,0.2778,17.17,10.61,% de lotes conformes: 61.82
+combinacion,GLIFORTE MAX · PROV-E,Consistencia lote a lote,82.1,0.2222,18.24,3.98,Ppk promedio en origen (puntaje): 82.2 | % de lotes anómalos (Isolation Forest): 1.82
+combinacion,GLIFORTE MAX · PROV-E,Hallazgos registrados,72.5,0.1944,14.1,5.35,Puntaje medio de observaciones (sobre 10): 9.45
+combinacion,GLIFORTE MAX · PROV-E,Estabilidad en almacén,95.3,0.1667,15.88,0.79,% de lotes con falla en almacén: 4.26 | Ppk de la retención tras EA: 2.64 | % de lotes en almacén con riesgo alto: 0.0
+combinacion,GLIFORTE MAX · PROV-E,Confiabilidad del COA,46.8,0.1389,6.5,7.39,Mediana |COA − origen| (% del declarado): 1.06 | % de lotes con IA bajo el declarado en origen: 34.54
+combinacion,MANCOPARTS · PROV-A,Cumplimiento de especificación,86.7,0.2778,24.07,3.7,% de lotes conformes: 86.67
+combinacion,MANCOPARTS · PROV-A,Consistencia lote a lote,56.2,0.2222,12.48,9.74,Ppk promedio en origen (puntaje): 69.32 | % de lotes anómalos (Isolation Forest): 8.33
+combinacion,MANCOPARTS · PROV-A,Hallazgos registrados,86.5,0.1944,16.82,2.62,Puntaje medio de observaciones (sobre 10): 9.73
+combinacion,MANCOPARTS · PROV-A,Estabilidad en almacén,89.3,0.1667,14.88,1.78,% de lotes con falla en almacén: 2.13 | Ppk de la retención tras EA: 3.42 | % de lotes en almacén con riesgo alto: 12.5
+combinacion,MANCOPARTS · PROV-A,Confiabilidad del COA,96.7,0.1389,13.43,0.46,Mediana |COA − origen| (% del declarado): 0.24 | % de lotes con IA bajo el declarado en origen: 3.33
+proveedor,PROV-A,Cumplimiento de especificación,90.4,0.2778,25.11,2.67,"Promedio ponderado por lotes de: AGROALPHA · PROV-A, CROCANT · PROV-A, DELETE · PROV-A, GLIFORTE MAX · PROV-A, MANCOPARTS · PROV-A"
+proveedor,PROV-A,Consistencia lote a lote,74.8,0.2222,16.62,5.6,"Promedio ponderado por lotes de: AGROALPHA · PROV-A, CROCANT · PROV-A, DELETE · PROV-A, GLIFORTE MAX · PROV-A, MANCOPARTS · PROV-A"
+proveedor,PROV-A,Hallazgos registrados,89.3,0.1944,17.36,2.08,"Promedio ponderado por lotes de: AGROALPHA · PROV-A, CROCANT · PROV-A, DELETE · PROV-A, GLIFORTE MAX · PROV-A, MANCOPARTS · PROV-A"
+proveedor,PROV-A,Estabilidad en almacén,92.4,0.1667,15.4,1.27,"Promedio ponderado por lotes de: AGROALPHA · PROV-A, CROCANT · PROV-A, DELETE · PROV-A, GLIFORTE MAX · PROV-A, MANCOPARTS · PROV-A"
+proveedor,PROV-A,Confiabilidad del COA,97.3,0.1389,13.51,0.38,"Promedio ponderado por lotes de: AGROALPHA · PROV-A, CROCANT · PROV-A, DELETE · PROV-A, GLIFORTE MAX · PROV-A, MANCOPARTS · PROV-A"
+proveedor,PROV-B,Cumplimiento de especificación,82.5,0.2778,22.92,4.86,Promedio ponderado por lotes de: AGROALPHA · PROV-B
+proveedor,PROV-B,Consistencia lote a lote,46.2,0.2222,10.27,11.96,Promedio ponderado por lotes de: AGROALPHA · PROV-B
+proveedor,PROV-B,Hallazgos registrados,83.5,0.1944,16.24,3.21,Promedio ponderado por lotes de: AGROALPHA · PROV-B
+proveedor,PROV-B,Estabilidad en almacén,93.1,0.1667,15.52,1.15,Promedio ponderado por lotes de: AGROALPHA · PROV-B
+proveedor,PROV-B,Confiabilidad del COA,95.0,0.1389,13.19,0.69,Promedio ponderado por lotes de: AGROALPHA · PROV-B
+proveedor,PROV-C,Cumplimiento de especificación,85.0,0.2778,23.61,4.17,Promedio ponderado por lotes de: AGROALPHA · PROV-C
+proveedor,PROV-C,Consistencia lote a lote,52.0,0.2222,11.56,10.67,Promedio ponderado por lotes de: AGROALPHA · PROV-C
+proveedor,PROV-C,Hallazgos registrados,91.0,0.1944,17.69,1.75,Promedio ponderado por lotes de: AGROALPHA · PROV-C
+proveedor,PROV-C,Estabilidad en almacén,48.5,0.1667,8.08,8.58,Promedio ponderado por lotes de: AGROALPHA · PROV-C
+proveedor,PROV-C,Confiabilidad del COA,95.0,0.1389,13.19,0.69,Promedio ponderado por lotes de: AGROALPHA · PROV-C
+proveedor,PROV-E,Cumplimiento de especificación,61.8,0.2778,17.17,10.61,Promedio ponderado por lotes de: GLIFORTE MAX · PROV-E
+proveedor,PROV-E,Consistencia lote a lote,82.1,0.2222,18.24,3.98,Promedio ponderado por lotes de: GLIFORTE MAX · PROV-E
+proveedor,PROV-E,Hallazgos registrados,72.5,0.1944,14.1,5.35,Promedio ponderado por lotes de: GLIFORTE MAX · PROV-E
+proveedor,PROV-E,Estabilidad en almacén,95.3,0.1667,15.88,0.78,Promedio ponderado por lotes de: GLIFORTE MAX · PROV-E
+proveedor,PROV-E,Confiabilidad del COA,46.8,0.1389,6.5,7.39,Promedio ponderado por lotes de: GLIFORTE MAX · PROV-E
+proveedor,PROV-D,Cumplimiento de especificación,33.3,0.2778,9.25,18.53,Promedio ponderado por lotes de: CROCANT · PROV-D
+proveedor,PROV-D,Consistencia lote a lote,64.5,0.2222,14.33,7.89,Promedio ponderado por lotes de: CROCANT · PROV-D
+proveedor,PROV-D,Hallazgos registrados,59.0,0.1944,11.47,7.97,Promedio ponderado por lotes de: CROCANT · PROV-D
+proveedor,PROV-D,Estabilidad en almacén,0.0,0.1667,0.0,16.67,Promedio ponderado por lotes de: CROCANT · PROV-D
+proveedor,PROV-D,Confiabilidad del COA,97.8,0.1389,13.58,0.31,Promedio ponderado por lotes de: CROCANT · PROV-D

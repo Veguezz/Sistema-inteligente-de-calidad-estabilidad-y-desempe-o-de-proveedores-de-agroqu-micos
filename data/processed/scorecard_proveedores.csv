@@ -1,0 +1,6 @@
+﻿proveedor,productos,lotes,Cumplimiento de especificación,Consistencia lote a lote,Hallazgos registrados,Estabilidad en almacén,Confiabilidad del COA,Puntaje final,Clase,combinación más débil
+PROV-A,5,260,90.4,74.8,89.3,92.4,97.3,88.0,A,MANCOPARTS · PROV-A (82)
+PROV-B,1,40,82.5,46.2,83.5,93.1,95.0,78.1,B,AGROALPHA · PROV-B (78)
+PROV-C,1,40,85.0,52.0,91.0,48.5,95.0,74.1,B,AGROALPHA · PROV-C (74)
+PROV-E,1,55,61.8,82.1,72.5,95.3,46.8,71.9,B,GLIFORTE MAX · PROV-E (72)
+PROV-D,1,45,33.3,64.5,59.0,0.0,97.8,48.6,C,CROCANT · PROV-D (49)

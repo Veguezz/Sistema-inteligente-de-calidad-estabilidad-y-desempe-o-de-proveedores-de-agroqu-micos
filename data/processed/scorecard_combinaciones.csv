@@ -1,0 +1,10 @@
+﻿combinacion,Cumplimiento de especificación,Consistencia lote a lote,Hallazgos registrados,Estabilidad en almacén,Confiabilidad del COA,Puntaje final,Clase,alertas
+AGROALPHA · PROV-A,97.5,81.9,90.0,93.3,100.0,92.2,A,1 lote en almacén con riesgo alto de falla
+CROCANT · PROV-A,91.1,79.6,93.0,96.9,97.8,90.8,A,Sin alertas
+GLIFORTE MAX · PROV-A,90.9,80.1,91.0,93.5,98.2,90.0,A,1 lote en almacén con riesgo alto de falla
+DELETE · PROV-A,88.3,80.2,87.5,90.5,95.0,87.6,A,2 lotes en almacén con riesgo alto de falla
+MANCOPARTS · PROV-A,86.7,56.2,86.5,89.3,96.7,81.7,A,2 lotes en almacén con riesgo alto de falla
+AGROALPHA · PROV-B,82.5,46.2,83.5,93.1,95.0,78.1,B,Sin alertas
+AGROALPHA · PROV-C,85.0,52.0,91.0,48.5,95.0,74.1,B,Deriva confirmada: pH en origen sube 0.19 por año · Deriva confirmada: Retención IA (EA) baja 0.71 por año · 3 lotes en almacén con riesgo alto de falla
+GLIFORTE MAX · PROV-E,61.8,82.1,72.5,95.3,46.8,71.9,B,Sin alertas
+CROCANT · PROV-D,33.3,64.5,59.0,0.0,97.8,48.6,C,12 lotes en almacén con riesgo alto de falla
