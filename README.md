@@ -5,7 +5,7 @@ Proyecto final del Diplomado en Inteligencia Artificial · Khipus AI Hackathon
 Autora: Valeria Eguez Limpias
 Tema: Business Productivity and Automation
 
-🎥 Video demo: [Completar con el link de Google Drive]
+🎥 Video demo: https://drive.google.com/drive/folders/1LmU5KB3eZqd8eOeANahrETWISiymYfte?usp=sharing 
 
 ## De qué se trata
 
